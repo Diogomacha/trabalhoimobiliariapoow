@@ -1,0 +1,868 @@
+{
+	"info": {
+		"_postman_id": "021943df-d3c0-4b1f-9044-af8d984ed248",
+		"name": "Imobiliaria",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49587433",
+		"_collection_link": "https://diogo-machado-1db1b7b3-5077492.postman.co/workspace/DIOGO-SEEGER-MACHADO's-Workspac~a1213893-e861-40cd-8fa4-31461a8016f7/collection/49587433-021943df-d3c0-4b1f-9044-af8d984ed248?action=share&source=collection_link&creator=49587433"
+	},
+	"item": [
+		{
+			"name": "Logar",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "localhost:8080/login",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListaClientes",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "localhost:8080/clientes/listar",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"clientes",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListaClientesid",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "localhost:8080/cliente/1",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"cliente",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeletarCliente",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "localhost:8080/cliente/3",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"cliente",
+						"3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastrarCliente",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"jorge\",\r\n  \"cpf\": \"031.884.550.55\",\r\n  \"telefone\": \"55991999999\",\r\n  \"email\": \"jorge@jorge.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/cliente",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"cliente"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarClienteuuid",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/cliente/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"cliente",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AtualizarCliente",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"marcos\",\r\n  \"cpf\": \"021.778.999.5\",\r\n  \"telefone\": \"string\",\r\n  \"email\": \"user@example.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/cliente/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"cliente",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarImoveluuid",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/imovel/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AtualizarImovel",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"endereco\": \"Rua Andradas\",\r\n  \"tipo\": \"Apartamento\",\r\n  \"valor\": 20.000,\r\n  \"proprietarioUuid\": \"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:8080/imovel/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastrarImovel",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"endereco\": \"Rua Roraima\",\r\n  \"tipo\": \"Casa\",\r\n  \"valor\": 50.000,\r\n  \"proprietarioUuid\": \"\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/imovel",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarImovelID",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/imovel/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeletarImovel",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/imovel/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListarImovel",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/imovel/listar",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"imovel",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarPropreitariouuid",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/propretario/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"propretario",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AtualizaProprietario",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"Luiz\",\r\n  \"cpf\": \"021.444.555-32\",\r\n  \"telefone\": \"55992554433\",\r\n  \"email\": \"luiz@luiz.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/proprietario/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"proprietario",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastrarProprietario",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"José\",\r\n  \"cpf\": \"088.333.777-32\",\r\n  \"telefone\": \"55991432323\",\r\n  \"email\": \"marcos@marcos.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/proprietario",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"proprietario"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarProprietarioid",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"Luiz\",\r\n  \"cpf\": \"021.444.555-32\",\r\n  \"telefone\": \"55992554433\",\r\n  \"email\": \"luiz@luiz.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/proprietario/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"proprietario",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeletarProprietario",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"José\",\r\n  \"cpf\": \"088.333.777-32\",\r\n  \"telefone\": \"55991432323\",\r\n  \"email\": \"marcos@marcos.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/proprietario/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"proprietario",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListarProprietarios",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"nome\": \"José\",\r\n  \"cpf\": \"088.333.777-32\",\r\n  \"telefone\": \"55991432323\",\r\n  \"email\": \"marcos@marcos.com\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/proprietario/listar",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"proprietario",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarContratouuid",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/contrato/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "AtualizarContrato",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"dataInicio\": \"09/11/2025\",\r\n  \"dataFim\": \"15/12/2026\",\r\n  \"tipoContrato\": \"Locação\",\r\n  \"valorFinal\": 50.000,\r\n  \"imovelUuid\": \"\",\r\n  \"clienteUuid\": \"\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/contrato/uuid/{uuid}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato",
+						"uuid",
+						"{uuid}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastrarContrato",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"dataInicio\": \"11/01/2025\",\r\n  \"dataFim\": \"02/09/2026\",\r\n  \"tipoContrato\": \"Venda\",\r\n  \"valorFinal\": 120.000,\r\n  \"imovelUuid\": \"\",\r\n  \"clienteUuid\": \"\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/contrato",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarContrato",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"dataInicio\": \"11/01/2025\",\r\n  \"dataFim\": \"02/09/2026\",\r\n  \"tipoContrato\": \"Venda\",\r\n  \"valorFinal\": 120.000,\r\n  \"imovelUuid\": \"\",\r\n  \"clienteUuid\": \"\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/contrato/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DeletarContrato",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/contrato/id",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato",
+						"id"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ListarContratos",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "",
+						"value": "",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "localhost:8080/contrato/listar",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"contrato",
+						"listar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "CadastrarUsuario",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"carlos@carlos.com\",\r\n  \"senha\": \"1234\",\r\n  \"permissao\": \"ADMIN\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/usuario",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"usuario"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "BuscarUsuario",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"carlos@carlos.com\",\r\n  \"senha\": \"1234\",\r\n  \"permissao\": \"ADMIN\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/usuario/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"usuario",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "UsuarioListar",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"carlos@carlos.com\",\r\n  \"senha\": \"1234\",\r\n  \"permissao\": \"ADMIN\"\r\n}"
+				},
+				"url": {
+					"raw": "localhost:8080/usuario/{id}",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"usuario",
+						"{id}"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
